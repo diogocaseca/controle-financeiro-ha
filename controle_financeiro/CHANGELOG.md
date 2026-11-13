@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.15
+
+- Dívidas & poupanças: movimentos separados por mês, com o total do mês e o saldo ao fim dele.
+
 ## 0.4.14
 
 - Parcelados: o mês de referência de uma compra nova vem preenchido com o mês seguinte ao atual.
