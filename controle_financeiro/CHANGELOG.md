@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0
+
+- Imagens prontas (amd64 e aarch64) publicadas pelo GitHub Actions: instalar e atualizar
+  passa a ser um download, sem construir a imagem no Home Assistant.
+
 ## 0.4.15
 
 - Dívidas & poupanças: movimentos separados por mês, com o total do mês e o saldo ao fim dele.
