@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.2
+
+- Contas: o quadro "Nova conta" também pode ser escondido (começa escondido).
+
 ## 0.5.1
 
 - Fixos, Parcelados e Dívidas & poupanças: o quadro de inserção pode ser escondido

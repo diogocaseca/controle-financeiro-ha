@@ -1,6 +1,6 @@
 # https://contributors.home-assistant.io/apps/reference/configuration/
 name: Controle Financeiro
-version: "0.5.1"
+version: "0.5.2"
 slug: controle_financeiro
 description: Controle financeiro pessoal — contas fixas, cartão, parcelados e dívidas.
 url: "https://github.com/diogocaseca/controle-financeiro"
