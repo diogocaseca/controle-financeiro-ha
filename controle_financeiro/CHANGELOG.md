@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.1
+
+- Fixos, Parcelados e Dívidas & poupanças: o quadro de inserção pode ser escondido
+  (começa escondido; a escolha vale em todos os aparelhos).
+
 ## 0.5.0
 
 - Imagens prontas (amd64 e aarch64) publicadas pelo GitHub Actions: instalar e atualizar
