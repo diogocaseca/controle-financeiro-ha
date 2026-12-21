@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.3
+
+- Mês: clicar numa dívida/poupança abre os detalhes já rolados até os movimentos
+  daquele mês, com o grupo destacado.
+
 ## 0.5.2
 
 - Contas: o quadro "Nova conta" também pode ser escondido (começa escondido).
