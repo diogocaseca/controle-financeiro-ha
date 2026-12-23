@@ -5,7 +5,7 @@ FROM ${BUILD_FROM}
 # Commit do repositório do programa que esta versão do app instala.
 # Para atualizar: troque o commit, suba "version" no config.yaml e registre no CHANGELOG.
 ARG APP_REPO=https://github.com/diogocaseca/controle-financeiro
-ARG APP_COMMIT=8c31da22e28e7da304a1d8e5f6af9c8b56433ea6
+ARG APP_COMMIT=ec097e8e37ac35d74c1af5ecfd40eab2041255fa
 
 RUN \
     apk add --no-cache python3 tzdata \

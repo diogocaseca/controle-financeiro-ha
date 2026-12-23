@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.4
+
+- O app abre no próximo mês quando todas as despesas do mês vigente estão com ✓, e volta
+  ao vigente se entrar uma despesa sem ✓. "Agora" leva sempre ao mês do calendário.
+
 ## 0.5.3
 
 - Mês: clicar numa dívida/poupança abre os detalhes já rolados até os movimentos
