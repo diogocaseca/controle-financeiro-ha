@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.5
+
+- Lançamento de valor 0 sem ✓ agora conta em "A confirmar" e segura o mês vigente.
+
 ## 0.5.4
 
 - O app abre no próximo mês quando todas as despesas do mês vigente estão com ✓, e volta
